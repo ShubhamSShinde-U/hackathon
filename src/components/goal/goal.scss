@@ -1,0 +1,90 @@
+.goal-setting {
+    display: flex;
+    flex-direction: column;
+    // background-color: white;
+    width: 100%;
+    .goal-title{
+        color: black;
+        font-weight: 800;
+        font-size: 14px;
+        margin-bottom: 4px;
+    }.goal-title {
+        color: black;
+        display: flex;
+
+        span {
+            font-size: 24px;
+            background-color: white;
+        }
+
+        input {
+            color: rgb(49, 49, 239);
+            background-color: white;
+            border-radius: 12px;
+            // border: 1px solid gray;
+            flex: 1;font-family: monospace;
+            letter-spacing: 1.3px;
+            border: none;
+            padding: 12px;
+            font-size: 16px;
+            outline: none;
+            font-weight: 600;
+        }
+    }
+    .goal-sub-goal {
+        position: relative;
+        margin-left: 40px;
+        display: flex;
+        margin-top: 12px;
+        align-items: center;
+        justify-content: center;
+
+        input {
+            flex: 1;
+            border: none;
+            border-radius: 12px;
+            padding: 8px 12px;
+            font-size: 14px;
+            font-family: monospace;
+            outline: none;
+            font-weight: 400;
+            color: rgb(38, 38, 129);
+            background-color: white;
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            top: -12px;
+            left: -14px;
+            height: 24px;
+            width: 12px;
+            border-left: 2px solid rgb(100, 19, 132);
+            border-bottom: 2px solid rgb(100, 19, 132);
+        }
+        .remove-sub {
+            height: 24px;
+            width: 24px;
+            display: flex;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: rgb(207, 205, 205);
+            cursor: pointer;
+            border-radius: 50%;
+            cursor: pointer;
+            background-color: lightblue;
+            transform: rotate(45deg);
+            margin-left: 12px;
+        }
+        .add-sub {
+            // padding: 4px;
+
+            height: 24px;
+            width: 24px;
+            display: flex;
+            justify-content: center;
+            border-radius: 50%;margin-left: 12px;
+            background-color: rgb(207, 205, 205);
+            cursor: pointer;
+        }
+    }
+}

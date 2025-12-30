@@ -1,0 +1,117 @@
+.edit-page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    flex-direction: column;
+    width: 100vw;
+    position: relative;
+
+    .save{
+        position: absolute;
+        background-color: rgb(198, 80, 198);
+        padding:8px 12px;
+        border-radius: 14px;
+        right: 15px;
+        top:15px;cursor: pointer;
+    }
+    .edit-page-container {
+        width: 9in;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        padding-top: 36px;
+        align-items: start;
+        // justify-content: center;
+        gap: 50px;
+        height: 11in;
+        margin-top: 24px;
+        background-color: white;
+        #textarea {
+            height: 100%;
+            max-width: 100%;
+            width: calc(100% - 24px);
+            padding: 1px 15px;
+            color: black;
+            font-size: 16px;
+            line-height: 28px; /* spacing between lines */
+            resize: none;
+            border: none;
+            outline: none;
+
+            background: linear-gradient(#7f85ae 1px, transparent 1px) repeat-y;
+            background-size: 100% 28px;
+
+            color: rgb(49, 49, 239);
+        }
+
+        .achievement-wrapper {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(255, 255, 255);
+            height: 100px;
+            position: relative;
+
+            border-radius: 12px;
+            box-shadow: 3px 3px 3px 2px rgb(194, 182, 255);
+
+            &::after {
+                content: "🦄";
+                position: absolute;
+                top: -30px;
+                left: 50%;
+                right: 50%;
+                font-size: 34px;
+                z-index: 2;
+            }
+
+            .achievement-title {
+                padding: 20px 44px;
+                font-size: 18px;
+                position: relative;
+                background-color: white;
+                color: rgb(100, 19, 132);
+                outline: none;
+                border: none;
+                border-radius: 12px;
+                font-weight: 600;
+                text-align: start;
+            }
+
+            .achievement-desc {
+                color: black;
+            }
+        }
+
+        .goal-setting {
+            display: flex;
+            flex-direction: column;
+            // background-color: white;
+            width: 100%;
+            .goal-title {
+                color: black;
+                display: flex;
+                span {
+                    font-size: 24px;
+                    background-color: white;
+                }
+            }
+            .goal-sub-goal {
+                position: relative;
+                margin-left: 40px;
+                display: flex;
+
+                .input {
+                    flex: 1;
+                    border: none;
+                    padding: 4px 12px;
+                    font-size: 14px;
+                    outline: none;
+                    font-weight: 400;
+                    color: rgb(38, 38, 129);
+                }
+            }
+        }
+    }
+}

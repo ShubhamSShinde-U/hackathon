@@ -1,0 +1,467 @@
+.landing-page-wrapper {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    color: black;
+    overflow: hidden;max-width: 1280px;overflow: hidden;
+
+    .header {
+        background-color: #e8d3b6;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        .header-logo {
+            font-weight: 700;
+            font-size: 16px;
+            color: black;
+            font-family: monospace;
+            margin: 0 0 0 24px;
+        }
+    }
+    .title {
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+        margin-bottom: 24px;
+        h1 {
+            text-align: center;
+            width: 40%;
+
+            span {
+                font-family: inspirational;
+                font-weight: bold;
+            }
+        }
+    }
+    .cards-wrapper {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        position: relative;
+
+        .card-1 {
+            width: 200px;
+            height: 200px;
+            // border: 1px solid red;
+            object-fit: cover;
+            animation-name: card-1;
+            animation-duration: 3s;
+            animation-iteration-count: 1;
+            animation-timing-function: linear;
+            animation-fill-mode: forwards;
+            background-image: url("img/img-1.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: rotate(-4deg);
+            border-radius: 12px;
+        }
+        .card-2 {
+            width: 200px;
+            height: 200px;
+            // border: 1px solid red;
+            object-fit: cover;
+            animation-name: card2;
+            animation-duration: 3s;
+            animation-iteration-count: 1;
+            animation-timing-function: linear;
+            animation-fill-mode: forwards;
+            background-image: url("img/img-2.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: rotate(-10deg);
+            border-radius: 12px;
+        }
+        .card-3 {
+            width: 200px;
+            height: 200px;
+            // border: 1px solid red;
+            object-fit: cover;
+            animation-name: card3;
+            animation-duration: 3s;
+            animation-iteration-count: 1;
+            animation-timing-function: linear;
+            animation-fill-mode: forwards;
+            background-image: url("img/img-3.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: rotate(-2deg);
+            border-radius: 12px;
+        }
+        .card-4 {
+            width: 200px;
+            height: 200px;
+            // border: 1px solid red;
+            object-fit: cover;
+            animation-name: card1;
+            animation-duration: 3s;
+            animation-iteration-count: 1;
+            animation-timing-function: linear;
+            animation-fill-mode: forwards;
+            background-image: url("img/img-4.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: absolute;
+            top: -8px;
+            left: 50%;
+            z-index: 4;
+            transform: rotate(0) translateX(-50%);
+            border-radius: 12px;
+        }
+        .card-5 {
+            width: 200px;
+            height: 200px;
+            // border: 1px solid red;
+            object-fit: cover;
+            animation-name: card5;
+            animation-duration: 3s;
+            animation-iteration-count: 1;
+            animation-timing-function: linear;
+            animation-fill-mode: forwards;
+            background-image: url("img/img-1.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            z-index: 3;
+            transform: rotate(2deg) translateX(-50%);
+            border-radius: 12px;
+        }
+        .card-6 {
+            width: 200px;
+            height: 200px;
+            // border: 1px solid red;
+            object-fit: cover;
+            animation-name: card6;
+            animation-duration: 3s;
+            animation-iteration-count: 1;
+            animation-timing-function: linear;
+            animation-fill-mode: forwards;
+            background-image: url("img/img-2.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            z-index: 2;
+            transform: rotate(10deg) translateX(-50%);
+            border-radius: 12px;
+        }
+        .card-7 {
+            width: 200px;
+            height: 200px;
+            // border: 1px solid red;
+            object-fit: cover;
+            animation-name: card7;
+            animation-duration: 3s;
+            animation-iteration-count: 1;
+            animation-timing-function: linear;
+            animation-fill-mode: forwards;
+            background-image: url("img/img-3.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: rotate(4deg) translateX(-50%);
+            border-radius: 12px;
+        }
+    }
+    .tag-line {
+        margin-top: 240px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        .tag {
+            font-size: 16px;
+        }
+        .start {
+            background-color: #e8d3b6;
+            padding: 7px 32px;
+            border-radius: 24px;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+    }
+
+    .second-section {
+        display: flex;
+
+        flex-direction: column;
+        gap: 24px;
+        position: relative;
+        padding: 100px 24px;
+
+        .second-section-title {
+            font-size: 36px;
+            width: 50%;
+        }
+        .second-section-desc {
+            font-size: 20px;
+            width: 50%;
+        }
+        .start {
+            width: fit-content;
+        }
+
+        .section-card-wrapper {
+            .section-card-1 {
+                position: absolute;
+                top: 60%;
+                width: 200px;
+                height: 200px;
+                border: 1px solid gray;
+                left: 50%;
+                background-image: url("img/img-4.png");
+                background-size: cover;
+            }
+            .section-card-2 {
+                position: absolute;
+                top: 60%;
+                width: 200px;
+                height: 200px;
+                // border: 1px solid gray;
+                left: 50%;
+                background-image: url("img/img-1.png");
+                background-size: cover;
+
+                animation-name: section-card-2;
+                animation-duration: 2s;
+                animation-iteration-count: 1;
+                animation-fill-mode: forwards;
+            }
+            .section-card-3 {
+                position: absolute;
+                top: 60%;
+                width: 200px;
+                height: 200px;
+                // border: 1px solid gray;
+                left: 50%;
+                background-image: url("img/img-2.png");
+                background-size: cover;
+
+                animation-name: section-card-3;
+                animation-duration: 2s;
+                animation-iteration-count: 1;
+                animation-fill-mode: forwards;
+            }
+            .section-card-4 {
+                position: absolute;
+                top: 60%;
+                width: 200px;
+                height: 200px;
+                // border: 1px solid gray;
+                left: 50%;
+                background-image: url("img/img-3.png");
+                background-size: cover;
+
+                animation-name: section-card-4;
+                animation-duration: 2s;
+                animation-iteration-count: 1;
+                animation-fill-mode: forwards;
+            }
+            .section-card-5 {
+                position: absolute;
+                top: 60%;
+                width: 200px;
+                height: 200px;
+                // border: 1px solid gray;
+                left: 50%;
+                background-image: url("img/img-4.png");
+                background-size: cover;
+
+                animation-name: section-card-5;
+                animation-duration: 2s;
+                animation-iteration-count: 1;
+                animation-fill-mode: forwards;
+            }
+        }
+    }
+    .third-section{
+        display: flex;
+        flex-direction: column;
+        gap:24px;
+        padding-top: 300px;
+        align-items: center;
+        padding-bottom: 200px;
+        background-color: #f7efe2;
+
+        .third-section-title{
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .third-section-desc{
+            font-size: 18px;
+            font-family: monospace;
+        }
+    }
+    .section-third {
+        display: flex;
+        overflow: hidden;
+        margin-top: 10px;
+        
+        .first-set-imgs {
+            display: flex;
+            position: relative;
+            gap: 94px;
+            animation-name: scroll;
+            animation-duration: 14s;
+            animation-iteration-count: infinite;
+            padding-right: 94px;
+            animation-direction: normal;
+            animation-timing-function: linear;
+            .first-set-img-1 {
+                width: 60px;
+                height: 60px;
+                border-radius: 12px;
+                background-image: url("img/img-1.png");
+                background-size: cover;
+                // position: absolute;
+                // top: 120px;
+            }
+            .first-set-img-2 {
+                width: 60px;
+                height: 60px;
+                border-radius: 18px;
+                background-image: url("img/img-2.png");
+                background-size: cover;
+            }
+            .first-set-img-3 {
+                width: 60px;
+                height: 60px;
+                border-radius: 16px;
+                background-image: url("img/img-3.png");
+                background-size: cover;
+            }
+            .first-set-img-4 {
+                width: 60px;
+                height: 60px;
+                border-radius: 16px;
+                background-image: url("img/img-4.png");
+                background-size: cover;
+            }
+            .first-set-img-5 {
+                width: 60px;
+                height: 60px;
+                border-radius: 12px;
+                background-image: url("img/img-1.png");
+                background-size: cover;
+            }
+            .first-set-img-6 {
+                width: 60px;
+                height: 60px;
+                border-radius: 16px;
+                background-image: url("img/img-2.png");
+                background-size: cover;
+            }
+            .first-set-img-7 {
+                width: 60px;
+                height: 60px;
+                border-radius: 16px;
+                background-image: url("img/img-2.png");
+                background-size: cover;
+            }
+            .first-set-img-8 {
+                width: 60px;
+                height: 60px;
+                border-radius: 16px;
+                background-image: url("img/img-4.png");
+                background-size: cover;
+            }
+        }
+    }
+}
+
+@keyframes card-1 {
+    0% {
+        // transform: rotate(30deg);
+    }
+    20% {
+        transform: rotate(-20deg);
+    }
+
+    100% {
+        // transform:  rotate(-10deg);
+        left: 10%;
+        top: 35px;
+    }
+}
+
+@keyframes card2 {
+    100% {
+        left: 20%;
+        top: 18px;
+    }
+}
+@keyframes card3 {
+    100% {
+        left: 30%;
+        // top:1px
+    }
+}
+@keyframes card5 {
+    100% {
+        left: 60%;
+    }
+}
+@keyframes card6 {
+    100% {
+        left: 70%;
+        top: 30px;
+    }
+}
+
+@keyframes card7 {
+    100% {
+        left: 80%;
+
+        top: 35px;
+    }
+}
+
+@keyframes section-card-2 {
+    100% {
+        top: 75%;
+        left: 60%;
+    }
+}
+
+@keyframes section-card-3 {
+    100% {
+        top: 85%;
+        left: 70%;
+    }
+}
+
+@keyframes section-card-4 {
+    100% {
+        top: 95%;
+        left: 80%;
+    }
+}
+
+@keyframes section-card-5 {
+    100% {
+        top: 105%;
+        left: 90%;
+    }
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}

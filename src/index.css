@@ -1,0 +1,35 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+body {
+  margin: 0;
+  position: relative;
+  height: 100vh;
+  display: flex;
+}
+
+
+@font-face {
+  font-family: "inspirational";
+  src: url('./fonts/Inspiration-Regular.ttf') format('truetype');
+  font-weight: bold;
+  font-size: 19px;
+}
+.start {
+            background-color: #e8d3b6;
+            padding: 7px 32px;
+            border-radius: 24px;
+            margin-top: 10px;
+            font-size: 14px;
+        }
